@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MEENA G | Official Store</title>
+  <meta name="description" content="Shop MEENA G ready-to-wear winter kurta sets. Elegant everyday clothing in Khaddar and Dhanak fabrics." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home">MEENA G</a>
+    <nav>
+      <a href="#shop">Shop</a><a href="#about">About</a><a href="#delivery">Delivery</a>
+      <button id="cartButton" class="cart-btn">Cart <span id="cartCount">0</span></button>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Winter Ready-to-Wear</p>
+        <h1>Soft daily elegance, stitched for effortless style.</h1>
+        <p>Discover MEENA G kurta sets in refined winter fabrics, gentle tones, and easy everyday silhouettes.</p>
+        <a class="primary" href="#shop">Shop Collection</a>
+      </div>
+      <div class="hero-card">
+        <img src="https://cdn.shopify.com/s/files/1/2337/7003/files/media_image-155bf51ba3a44f44afd1f826a1812b6d_81bac1d9-bbee-492e-abe6-0db583d4ad2f.jpg?v=1764847193&width=600" alt="MEENA G Sard Khwaab slate grey kurta set" />
+      </div>
+    </section>
+
+    <section class="promise">
+      <div><strong>2-piece sets</strong><span>Top & bottom included</span></div>
+      <div><strong>Winter fabrics</strong><span>Khaddar & Dhanak</span></div>
+      <div><strong>WhatsApp checkout</strong><span>Confirm orders directly</span></div>
+    </section>
+
+    <section id="shop" class="shop-section">
+      <div class="section-head">
+        <p class="eyebrow">Collection</p>
+        <h2>Shop MEENA G</h2>
+        <div class="filters">
+          <button class="filter active" data-filter="all">All</button>
+          <button class="filter" data-filter="Khaddar">Khaddar</button>
+          <button class="filter" data-filter="Dhanak">Dhanak</button>
+        </div>
+      </div>
+      <div id="productGrid" class="product-grid"></div>
+    </section>
+
+    <section id="about" class="split">
+      <div><p class="eyebrow">About</p><h2>Everyday clothing with a polished eastern silhouette.</h2></div>
+      <p>MEENA G focuses on practical ready-to-wear pieces with clean cuts, winter-friendly fabric choices, and colors made for repeat wear.</p>
+    </section>
+
+    <section id="delivery" class="info-grid">
+      <article><h3>Order process</h3><p>Add items to cart, review your selection, then send the order on WhatsApp for final confirmation.</p></article>
+      <article><h3>Payments</h3><p>Connect Easypaisa, JazzCash, bank transfer, COD, or a payment gateway when you are ready to go live.</p></article>
+      <article><h3>Domain</h3><p>Upload these files to your hosting and point <strong>meena-g.com</strong> to the hosting nameservers.</p></article>
+    </section>
+  </main>
+
+  <aside id="cartDrawer" class="drawer" aria-hidden="true">
+    <div class="drawer-head"><h2>Your Cart</h2><button id="closeCart">×</button></div>
+    <div id="cartItems"></div>
+    <div class="drawer-foot"><div class="total"><span>Total</span><strong id="cartTotal">PKR 0</strong></div><button id="checkout" class="primary wide">Checkout on WhatsApp</button></div>
+  </aside>
+  <div id="overlay" class="overlay"></div>
+
+  <footer><strong>MEENA G</strong><span>© 2026 meena-g.com</span></footer>
+  <script src="products.js"></script><script src="script.js"></script>
+</body>
+</html>
